@@ -115,52 +115,52 @@ footer a{color:var(--ac2);text-decoration:none;font-weight:600}
 </head>
 <body>
 
-<div class="demo-bar">⚡ LIVE DEMO — this is a working mock-up built by <a href="https://mendgroup.co.za">MEND GROUP</a>. Your real version uses your client list, your deadlines, your branding.</div>
+<div class="demo-bar">Demo with sample data. Built by <a href="https://mendgroup.co.za">MEND GROUP</a> — your version runs on your client list and your deadlines.</div>
 
 <header><div class="wrap hd">
   <div class="brand"><div class="logo">M</div><div><b>Document Chase</b><span>Provisional tax · Aug 2026 cycle</span></div></div>
-  <div class="countdown">⏳ <span>SARS provisional deadline in</span> <b id="days">25</b> <span>days</span></div>
+  <div class="countdown">⏳ <span>Provisional deadline in</span> <b id="days">25</b> <span>days left</span></div>
 </div></header>
 
 <div class="wrap">
 
   <div class="intro">
-    <h1>Who still owes you documents — answered, continuously.</h1>
-    <p>Instead of working down a spreadsheet and sending the same message 150 times, the system tracks every client's outstanding documents, sends the reminders on a schedule, escalates the ones who ignore them, and shows you exactly where the practice stands. <span class="hl">Everything below updates by itself.</span></p>
+    <h1>Who still owes you documents?</h1>
+    <p>This is the board your practice would open every morning in August. It knows what each client still owes, sends the reminders on a schedule you set, and flags the ones who have gone quiet. <span class="hl">Nobody types any of it.</span></p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="k">Clients in cycle</div><div class="v">148</div>
-      <div class="bar"><i style="width:62%;background:var(--ok)"></i><i style="width:23%;background:var(--warn)"></i><i style="width:15%;background:var(--bad)"></i></div>
-      <div class="s">92 complete · 34 partial · 22 nothing</div></div>
-    <div class="stat"><div class="k">Documents received</div><div class="v ok" id="pct">62%</div><div class="s" id="docs">418 of 674 collected</div></div>
-    <div class="stat"><div class="k">Reminders sent automatically</div><div class="v ac" id="sent">1,204</div><div class="s">this cycle · 0 by hand</div></div>
-    <div class="stat"><div class="k">Hours saved</div><div class="v ac">31</div><div class="s">≈ R6,200 of billable time</div></div>
+    <div class="stat"><div class="k">Clients in cycle</div><div class="v">137</div>
+      <div class="bar"><i style="width:59%;background:var(--ok)"></i><i style="width:28%;background:var(--warn)"></i><i style="width:13%;background:var(--bad)"></i></div>
+      <div class="s">81 complete · 39 partial · 17 nothing</div></div>
+    <div class="stat"><div class="k">Documents received</div><div class="v ok" id="pct">59%</div><div class="s" id="docs">407 of 685 collected</div></div>
+    <div class="stat"><div class="k">Reminders sent automatically</div><div class="v ac" id="sent">983</div><div class="s">this cycle · 0 by hand</div></div>
+    <div class="stat"><div class="k">Hours saved</div><div class="v ac">26½</div><div class="s">≈ R5,300 of billable time</div></div>
   </div>
 
   <div class="grid">
     <div class="card">
       <div class="ch">
-        <div><h2>Outstanding clients</h2><div class="sub">Sorted by risk — the ones who never respond float to the top</div></div>
-        <button class="btn" id="run">▶ Run today's chase</button>
+        <div><h2>Outstanding clients</h2><div class="sub">Worst offenders first</div></div>
+        <button class="btn" id="run">Run today's chase</button>
       </div>
       <table>
         <thead><tr><th>Client</th><th>Documents</th><th>Last contact</th><th>Status</th></tr></thead>
         <tbody id="tb"></tbody>
       </table>
-      <div class="note">📄 <b>IRP6</b> · <b>BNK</b> bank statements · <b>INV</b> invoices · <b>PAY</b> payroll · <b>VAT</b> VAT records — green = received, red = outstanding.</div>
+      <div class="note"><b>IRP6</b> · <b>BNK</b> bank statements · <b>INV</b> invoices · <b>PAY</b> payroll · <b>VAT</b> VAT records — green = received, red = outstanding.</div>
     </div>
 
     <div class="card">
-      <div class="ch"><div><h2>Activity</h2><div class="sub">Every action logged automatically</div></div></div>
+      <div class="ch"><div><h2>Activity</h2><div class="sub">What the system did today</div></div></div>
       <div class="feed" id="feed"></div>
     </div>
   </div>
 
   <div class="cta">
     <div>
-      <h3>This runs for your practice in 7–10 days.</h3>
-      <p>Built around your client list and your deadlines — reminders by email and WhatsApp, escalation rules you set, and this dashboard on your phone. It sits on top of Xero, Sage, Draftworx or a spreadsheet; nothing gets replaced and your clients have nothing new to learn. <span class="price">Fixed price from R5,000</span>, 50% to start.</p>
+      <h3>We can have this running for you in 7–10 days.</h3>
+      <p>Reminders go by email and WhatsApp, on rules you decide. It reads from whatever you already use (Xero, Sage, Draftworx, or the spreadsheet you actually keep it in) so nothing gets replaced and your clients have nothing new to learn. <span class="price">Fixed price from R5,000</span>, half up front.</p>
     </div>
     <div class="cta-btns">
       <a class="a-wa" href="https://wa.me/27832092120?text=Hi%20Jakote%2C%20I%20saw%20the%20document%20chase%20demo%20%E2%80%94%20I%27d%20like%20to%20talk%20about%20setting%20this%20up." target="_blank" rel="noopener">💬 WhatsApp Jakote</a>
@@ -169,18 +169,18 @@ footer a{color:var(--ac2);text-decoration:none;font-weight:600}
   </div>
 </div>
 
-<footer><div class="wrap">Demo built by <a href="https://mendgroup.co.za">MEND GROUP (PTY) LTD</a> · Reg 96070 · Jakote Lejaha · +27 83 209 2120<br>Client names below are fictional — no real practice data is shown.</div></footer>
+<footer><div class="wrap">Demo built by <a href="https://mendgroup.co.za">MEND GROUP (PTY) LTD</a> · Reg 96070 · Jakote Lejaha · +27 83 209 2120<br>Sample data. No real client information is shown.</div></footer>
 
 <script>
 const CLIENTS=[
- {n:"Thabo Molefe Transport",t:"Provisional · IRP6",d:[1,1,0,0,1],last:"3 reminders, no reply",s:"bad",txt:"Ignoring"},
- {n:"Naledi Retail CC",t:"Provisional · IRP6",d:[1,0,0,1,1],last:"Reminder 2 · 2 days ago",s:"warn",txt:"Chasing"},
- {n:"Kagiso Plumbing (Pty) Ltd",t:"Provisional · IRP6",d:[0,0,0,0,0],last:"Reminder 1 · 5 days ago",s:"bad",txt:"Nothing in"},
- {n:"Sunrise Bakery",t:"Provisional · IRP6",d:[1,1,1,0,1],last:"Reminder 1 · yesterday",s:"warn",txt:"Chasing"},
- {n:"Mabaso & Sons Logistics",t:"Provisional · IRP6",d:[1,1,0,1,1],last:"Replied · sending Friday",s:"warn",txt:"Promised"},
- {n:"Zanele Hair Studio",t:"Provisional · IRP6",d:[0,1,0,0,1],last:"Reminder 3 · today",s:"bad",txt:"Escalated"},
- {n:"Highveld Security Services",t:"Provisional · IRP6",d:[1,1,1,1,1],last:"All received · 4 days ago",s:"ok",txt:"Complete"},
- {n:"Lerato Consulting",t:"Provisional · IRP6",d:[1,1,1,1,0],last:"Reminder 1 · 3 days ago",s:"warn",txt:"Chasing"},
+ {n:"Molefe Transport CC",t:"IRP6 · prov",d:[1,1,0,0,1],last:"3 reminders, nothing back",s:"bad",txt:"Gone quiet"},
+ {n:"Naledi Trading Enterprise",t:"IRP6 · prov",d:[1,0,0,1,1],last:"Reminder 2 · Tue",s:"warn",txt:"Chasing"},
+ {n:"K. Mothibe Plumbing",t:"IRP6 · prov",d:[0,0,0,0,0],last:"Reminder 1 · last Fri",s:"bad",txt:"Nothing in"},
+ {n:"Bo-Kaap Bakery",t:"IRP6 · prov",d:[1,1,1,0,1],last:"Reminder 1 · yesterday",s:"warn",txt:"Payroll only"},
+ {n:"Mabaso & Sons Logistics",t:"IRP6 · prov",d:[1,1,0,1,1],last:"“bookkeeper is on leave till Mon”",s:"warn",txt:"Promised"},
+ {n:"Zanele Hair & Beauty",t:"IRP6 · prov",d:[0,1,0,0,1],last:"Reminder 3 · 07:30 today",s:"bad",txt:"Escalated"},
+ {n:"Highveld Security Services",t:"IRP6 · prov",d:[1,1,1,1,1],last:"All in · Mon",s:"ok",txt:"Done"},
+ {n:"Lerato Ndlovu Consulting",t:"IRP6 · prov",d:[1,1,1,1,0],last:"Reminder 1 · Wed",s:"warn",txt:"VAT only"},
 ];
 const LBL=["IRP6","BNK","INV","PAY","VAT"];
 const P={ok:"p-ok",warn:"p-warn",bad:"p-bad"};
@@ -196,11 +196,11 @@ function draw(){
 draw();
 
 const SEED=[
- {i:"got",c:"Highveld Security Services",t:"submitted the last outstanding document (VAT records)",m:"08:12"},
- {i:"esc",c:"Zanele Hair Studio",t:"escalated — 3 reminders ignored, flagged for a phone call",m:"08:05"},
- {i:"wa",c:"Mabaso & Sons Logistics",t:"replied on WhatsApp: “sending Friday”",m:"07:58"},
- {i:"mail",c:"Naledi Retail CC",t:"reminder 2 sent — bank statements + invoices still outstanding",m:"07:30"},
- {i:"mail",c:"14 clients",t:"scheduled reminder batch sent automatically",m:"07:30"},
+ {i:"got",c:"Highveld Security",t:"uploaded VAT records — file complete",m:"08:12"},
+ {i:"esc",c:"Zanele Hair & Beauty",t:"3rd reminder ignored, moved to your call list",m:"07:47"},
+ {i:"wa",c:"Mabaso & Sons",t:"replied on WhatsApp: “bookkeeper is on leave till Mon”",m:"07:41"},
+ {i:"mail",c:"Naledi Trading",t:"reminder 2 sent (bank statements, invoices)",m:"07:30"},
+ {i:"mail",c:"14 clients",t:"morning batch went out",m:"07:30"},
 ];
 const IC={mail:"✉",wa:"💬",esc:"⚠",got:"✓"};
 function feed(list){
@@ -214,17 +214,17 @@ feed(SEED);
 document.getElementById('run').addEventListener('click',function(){
   const b=this; b.disabled=true; b.textContent="Running…";
   const steps=[
-   {i:"mail",c:"Kagiso Plumbing (Pty) Ltd",t:"reminder 2 sent — nothing received yet",m:"now"},
-   {i:"wa",c:"Sunrise Bakery",t:"WhatsApp reminder sent — payroll still outstanding",m:"now"},
-   {i:"esc",c:"Thabo Molefe Transport",t:"escalated to you — 3 reminders, no reply in 11 days",m:"now"},
-   {i:"mail",c:"Lerato Consulting",t:"reminder 2 sent — VAT records outstanding",m:"now"},
+   {i:"mail",c:"K. Mothibe Plumbing",t:"reminder 2 sent, still nothing on file",m:"now"},
+   {i:"wa",c:"Bo-Kaap Bakery",t:"WhatsApp sent, payroll still missing",m:"now"},
+   {i:"esc",c:"Molefe Transport",t:"no reply in 11 days, escalated to you",m:"now"},
+   {i:"mail",c:"Lerato Ndlovu Consulting",t:"reminder 2 sent (VAT records)",m:"now"},
   ];
   let n=0, cur=SEED.slice();
   const iv=setInterval(()=>{
     cur.unshift(steps[n]); feed(cur);
-    const s=document.getElementById('sent'); s.textContent=(1204+n+1).toLocaleString();
-    if(++n>=steps.length){clearInterval(iv); b.textContent="✓ Chase complete — 4 actions";
-      setTimeout(()=>{b.disabled=false;b.textContent="▶ Run today's chase"},2600);}
+    const s=document.getElementById('sent'); s.textContent=(983+n+1).toLocaleString();
+    if(++n>=steps.length){clearInterval(iv); b.textContent="Done — 4 actions";
+      setTimeout(()=>{b.disabled=false;b.textContent="Run today's chase"},2600);}
   },850);
 });
 
