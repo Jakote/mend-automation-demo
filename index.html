@@ -119,14 +119,14 @@ footer a{color:var(--ac2);text-decoration:none;font-weight:600}
 
 <header><div class="wrap hd">
   <div class="brand"><div class="logo">M</div><div><b>Document Chase</b><span>Provisional tax · Aug 2026 cycle</span></div></div>
-  <div class="countdown">⏳ <span>Provisional deadline in</span> <b id="days">25</b> <span>days left</span></div>
+  <div class="countdown">⏳ <span id="cdlabel">Next provisional deadline</span> <b id="days">·</b></div>
 </div></header>
 
 <div class="wrap">
 
   <div class="intro">
     <h1>Who still owes you documents?</h1>
-    <p>This is the board your practice would open every morning in August. It knows what each client still owes, sends the reminders on a schedule you set, and flags the ones who have gone quiet. <span class="hl">Nobody types any of it.</span></p>
+    <p>This is the board your practice opens every morning of a filing cycle. It knows what each client still owes, sends the reminders on a schedule you set, and flags the ones who have gone quiet. <span class="hl">Nobody types any of it.</span></p>
   </div>
 
   <div class="stats">
@@ -135,7 +135,7 @@ footer a{color:var(--ac2);text-decoration:none;font-weight:600}
       <div class="s">81 complete · 39 partial · 17 nothing</div></div>
     <div class="stat"><div class="k">Documents received</div><div class="v ok" id="pct">59%</div><div class="s" id="docs">407 of 685 collected</div></div>
     <div class="stat"><div class="k">Reminders sent automatically</div><div class="v ac" id="sent">983</div><div class="s">this cycle · 0 by hand</div></div>
-    <div class="stat"><div class="k">Hours saved</div><div class="v ac">26½</div><div class="s">≈ R5,300 of billable time</div></div>
+    <div class="stat"><div class="k">Chased by hand</div><div class="v ac">0</div><div class="s">every reminder above went out on its own</div></div>
   </div>
 
   <div class="grid">
@@ -228,10 +228,18 @@ document.getElementById('run').addEventListener('click',function(){
   },850);
 });
 
-// countdown to 31 Aug 2026
+// Rolls to whichever SARS provisional deadline is next: 31 Aug, then 28/29 Feb.
+// The previous version counted to a single fixed date and read "in 0 days left"
+// from 1 September onward, on a page being shown to accountants.
 (function(){
-  const d=Math.max(0,Math.ceil((new Date("2026-08-31T00:00:00+02:00")-new Date())/864e5));
-  document.getElementById('days').textContent=d;
+  const now = new Date();
+  function feb(y){ const leap=(y%4===0&&y%100!==0)||y%400===0; return new Date(y+"-02-"+(leap?29:28)+"T23:59:59+02:00"); }
+  const marks = [new Date(now.getFullYear()+"-08-31T23:59:59+02:00"), feb(now.getFullYear()+1)];
+  const next = marks.find(d => d > now) || feb(now.getFullYear()+1);
+  const days = Math.ceil((next - now)/864e5);
+  const name = next.getMonth()===7 ? "first provisional, 31 August" : "second provisional, end February";
+  document.getElementById('cdlabel').textContent = name;
+  document.getElementById('days').textContent = days + (days===1 ? " day away" : " days away");
 })();
 </script>
 </body>
